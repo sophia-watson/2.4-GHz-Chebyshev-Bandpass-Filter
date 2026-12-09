@@ -2,7 +2,7 @@
 
 This repository holds the design scripts, fabrication files, and results for a third-order Chebyshev bandpass filter built as the final project for ENGR 3183 (Electromagnetic Fields) at the University of Central Oklahoma. The filter is an edge-coupled (parallel half-wave) microstrip design centered at 2.4 GHz with a 5% fractional bandwidth, 0.1 dB passband ripple, and 50 Ω ports. The same design was laid out on two Rogers substrates, RO4350B and RO4003C, milled in-house on a Makera Carvera Air, fitted with edge-launch SMA connectors, and measured on a vector network analyzer so the two materials could be compared.
 
-![Finished RO4003C and RO4350B filters with SMA connectors](images/report/finished-filters.jpg)
+![Finished RO4003C and RO4350B filters with SMA connectors](images/report/fig7-finished-filters.jpg)
 
 ## Design specification
 
@@ -59,9 +59,9 @@ The boards were milled on a Makera Carvera Air with two bits, a 0.8 mm corn bit 
 
 The first attempts did not clear the copper fully, so the end depth in Makera Studio was raised from 0.05 mm to 0.1 mm, and double-sided tape under the board fixed most of the leveling problem. The two narrowest gaps (the 0.236 mm and 0.248 mm outer coupling gaps) still did not cut through and were finished by hand with a knife, and some stray outer copper was removed by hand on the RO4003C board to break unwanted continuity.
 
-| Makera Studio toolpath | Early attempt with uncleared copper |
+| Figure 5: Makera Studio toolpath | Figure 6: Early attempt with uncleared copper |
 |---|---|
-| ![](images/report/makera-studio-toolpath.png) | ![](images/report/early-milling-attempt.jpg) |
+| ![](images/report/fig5-makera-studio-toolpath.png) | ![](images/report/fig6-early-milling-attempt.jpg) |
 
 ## Results
 
@@ -73,15 +73,23 @@ Both filters were measured on a VNA and performed close to the design. The RO400
 | Peak S21 | ≈ 0 dB | ≈ −4 dB | ≈ −4 dB |
 | Best S11 | < −16.4 dB | ≈ −23 dB | ≈ −17 dB |
 
-| RO4350B (measured) | RO4003C (measured) |
+| Figure 8: RO4350B measured on the VNA | Figure 9: RO4003C measured on the VNA |
 |---|---|
-| ![](images/report/vna-ro4350b.png) | ![](images/report/vna-ro4003c.png) |
+| ![](images/report/fig8-vna-ro4350b.png) | ![](images/report/fig9-vna-ro4003c.png) |
 
 Before fabrication the design was checked in MATLAB and as a lumped-element equivalent in Multisim, whose S-parameters agreed with MATLAB and whose Smith chart showed the tight double loop around 50 Ω expected of a third-order Chebyshev passband.
 
-| MATLAB design | Multisim S-parameters | Multisim Smith chart |
-|---|---|---|
-| ![](images/report/matlab-design.png) | ![](images/report/multisim-s-parameters.png) | ![](images/report/multisim-smith-chart.png) |
+**Figure 1: MATLAB filter specifications and simulated S-parameters**
+
+![MATLAB filter design](images/report/fig1-matlab-design.png)
+
+**Figure 2: Coupled-line filter circuit in Multisim**
+
+![Multisim circuit](images/report/fig2-multisim-circuit.png)
+
+| Figure 3: Simulated S11 and S22 on the Smith chart | Figure 4: Simulated S-parameter magnitude and phase |
+|---|---|
+| ![Multisim Smith chart](images/report/fig3-multisim-smith-chart.png) | ![Multisim S-parameters](images/report/fig4-multisim-s-parameters.png) |
 
 The full write-up, including the calculations and discussion, is in [`docs/ENGR3183-final-report.pdf`](docs/ENGR3183-final-report.pdf).
 
