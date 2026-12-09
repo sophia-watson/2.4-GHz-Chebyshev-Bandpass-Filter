@@ -1,0 +1,22 @@
+f0 = 2.4 GHz, FBW = 0.05, Z0 = 50.0 ohm, N = 3
+Substrate: er = 3.55, h = 0.813 mm, t = 17.5 um
+
+50-ohm feed: W = 1.795 mm  (eps_eff = 2.781 at f0, lambda_g = 74.90 mm)
+
+Sec    J*Z0     Z0e     Z0o    W mm    S mm  eps_e  eps_o    L mm  dL mm   Lcorr
+--------------------------------------------------------------------------------
+  1  0.2759   67.60   40.01   1.488   0.248  2.944  2.436  19.062  0.337  18.725  <-- S near mill limit
+  2  0.0722   53.87   46.65   1.766   1.391  2.954  2.616  18.720  0.349  18.371
+  3  0.0722   53.87   46.65   1.766   1.391  2.954  2.616  18.720  0.349  18.371
+  4  0.2759   67.60   40.01   1.488   0.248  2.944  2.436  19.062  0.337  18.725  <-- S near mill limit
+
+Check (model Z0e/Z0o at the synthesized W, S): S1: 67.60/40.01, S2: 53.87/46.65, S3: 53.87/46.65, S4: 67.60/40.01
+Hammerstad 0.412h-type dL for comparison (mm): 0.328, 0.335, 0.335, 0.328
+
+Total coupled-section length (sum of corrected L): 74.19 mm  (excluding 50-ohm feeds)
+
+Sensitivity to gap error (+/-0.025 mm on S, W held):
+  Sec 1: S-0.025: 67.9/39.3   S+0.025: 67.3/40.7
+  Sec 2: S-0.025: 53.9/46.6   S+0.025: 53.8/46.7
+  Sec 3: S-0.025: 53.9/46.6   S+0.025: 53.8/46.7
+  Sec 4: S-0.025: 67.9/39.3   S+0.025: 67.3/40.7

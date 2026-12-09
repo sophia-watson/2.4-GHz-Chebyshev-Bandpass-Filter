@@ -1,0 +1,15 @@
+%TF.GenerationSoftware,ENGR3183,make_gerbers.py,1.0*%
+%TF.FileFunction,Profile,NP*%
+%TF.FilePolarity,Positive*%
+%FSLAX46Y46*%
+%MOMM*%
+%LPD*%
+%ADD10C,0.100000*%
+D10*
+G01*
+X0Y0D02*
+X93357336Y0D01*
+X93357336Y23220923D01*
+X0Y23220923D01*
+X0Y0D01*
+M02*

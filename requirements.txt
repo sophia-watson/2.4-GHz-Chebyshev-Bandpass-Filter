@@ -1,0 +1,4 @@
+# coupled_line_filter.py needs only the Python standard library.
+# make_gerbers.py uses shapely to merge each conductor into one polygon (it falls back to
+# separate rectangles without it); make_clear_layer.py requires it.
+shapely>=2.0

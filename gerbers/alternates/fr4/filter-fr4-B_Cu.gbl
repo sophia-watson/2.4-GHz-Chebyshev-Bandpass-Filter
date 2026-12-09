@@ -1,0 +1,16 @@
+%TF.GenerationSoftware,ENGR3183,make_gerbers.py,1.0*%
+%TF.FileFunction,Copper,L2,Bot,Plane*%
+%TF.FilePolarity,Positive*%
+%FSLAX46Y46*%
+%MOMM*%
+%LPD*%
+G04 Solid ground plane*
+G36*
+X0Y0D02*
+G01*
+X86338282Y0D01*
+X86338282Y33466900D01*
+X0Y33466900D01*
+X0Y0D01*
+G37*
+M02*

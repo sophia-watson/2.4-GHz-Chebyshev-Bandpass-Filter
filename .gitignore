@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Editor and OS clutter
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Office lock and temp files
+~$*
+*.tmp
+
+# Makera Studio projects and generated toolpaths (regenerate from the Gerbers in milling/)
+*.cnc
+*.nc
+*.gcode
+
+# Simulation scratch output
+*.asv
+*.ms14.bak
